@@ -1,0 +1,6 @@
+@WolverineRabbitMQ.API_HostAddress = http://localhost:5055
+
+GET {{WolverineRabbitMQ.API_HostAddress}}/api/user/all
+Accept: application/json
+
+###
